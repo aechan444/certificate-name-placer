@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyInstaller output (the .exe is built with build_exe.bat)
+build/
+dist/
+*.spec
+
+# Temporary files written while saving certificates
+*.part

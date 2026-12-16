@@ -1,0 +1,8 @@
+# Certificate Name Placer - runtime dependencies
+# (tested with customtkinter 6.0.0, Pillow 13.0.0, openpyxl 3.1.5, xlrd 2.0.2, PyMuPDF 1.28.2)
+
+customtkinter>=5.2.2,<7      # modern desktop interface
+Pillow>=10.1,<14             # image processing and sharp text rendering
+openpyxl>=3.1,<4             # reading .xlsx / .xlsm files
+xlrd>=2.0,<3                 # reading old .xls files
+PyMuPDF>=1.24,<2             # PDF templates and PDF output (1.x has no extra dependencies)
