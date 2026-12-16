@@ -4,9 +4,10 @@ __pycache__/
 .venv/
 venv/
 
-# PyInstaller output (the .exe is built with build_exe.bat)
+# PyInstaller output (build_exe.bat). Only the finished program is kept in the repo.
 build/
-dist/
+dist/*
+!dist/Certificate Name Placer.exe
 *.spec
 
 # Temporary files written while saving certificates

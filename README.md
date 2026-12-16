@@ -7,8 +7,8 @@ Make personalized certificates in minutes: upload a **blank certificate** and an
 ## 1. Start the app
 
 ### Option A: the ready-made program (easiest)
-Double-click **`Certificate Name Placer.exe`** (in the `dist` folder after building, see section 5).
-Nothing else needs to be installed.
+Download **[`dist/Certificate Name Placer.exe`](dist/Certificate%20Name%20Placer.exe)** (on GitHub: open the file, then click **Download raw file**) and double-click it.
+Nothing else needs to be installed. If Windows shows "Windows protected your PC", click **More info → Run anyway**.
 
 ### Option B: run from the source files
 1. Install **Python 3.10 or newer** from <https://www.python.org/downloads/>.
